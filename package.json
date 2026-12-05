@@ -23,7 +23,7 @@
     "overrides": {
       "@types/react": "^18.3.22",
       "@types/react-dom": "^18.3.7",
-      "dompurify": "3.4.17"
+      "dompurify": "3.5.0"
     }
   }
 }
